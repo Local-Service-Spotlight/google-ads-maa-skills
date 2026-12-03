@@ -11,6 +11,8 @@ status: needs-work
 
 You run Google Ads for a local service business, or you manage the person who does. Each week you need to know three things. What did the ads do? Why? What should change next? This skill reads the account data and writes that weekly report. The report is called an MAA. That stands for Metrics, Analysis, Action. A second agent checks every number and every suggestion before a person sees it. Your first action is to check that the client has a ledger file. The ledger is the client's memory. It says what counts as a lead, what changed and when, and what we already watch. No ledger? Run the onboarding skill first. When this skill is done, the project lead reads a short summary and decides what to post.
 
+**The path:** Check the ledger → Draft the weekly report → Get a second review → Hand it to the project lead
+
 Terms used below, explained once: **MAA** is the report format, Metrics then
 Analysis then Action. **PMax** is Performance Max, a Google campaign type
 that places ads across Google's networks automatically. **Quality Score** is
