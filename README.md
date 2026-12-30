@@ -1,5 +1,7 @@
 # Google Ads MAA Skills
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](https://raw.githubusercontent.com/dennisyu/local-service-spotlight-skills/main/docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 A connected set of Claude skills for managing Google Ads for **local service
 businesses** using the MAA framework: **Metrics → Analysis → Action**. One skill
 diagnoses and quarterbacks; the others execute the fixes it calls for.
